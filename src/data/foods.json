@@ -1,0 +1,172 @@
+[
+  {
+    "id": "riz-basmati",
+    "name": "Riz (Basmati ou Complet)",
+    "category": "carbs",
+    "icon": "🍚",
+    "macros": { "carbs": 78.0, "proteins": 9.0, "fats": 1.0 }
+  },
+  {
+    "id": "patate-douce",
+    "name": "Patate Douce (Kumara)",
+    "category": "carbs",
+    "icon": "🍠",
+    "macros": { "carbs": 20.1, "proteins": 1.6, "fats": 0.1 }
+  },
+  {
+    "id": "pomme-de-terre",
+    "name": "Pomme de Terre",
+    "category": "carbs",
+    "icon": "🥔",
+    "macros": { "carbs": 17.0, "proteins": 2.0, "fats": 0.1 }
+  },
+  {
+    "id": "flocons-avoine",
+    "name": "Flocons d'Avoine",
+    "category": "carbs",
+    "icon": "🥣",
+    "macros": { "carbs": 60.0, "proteins": 13.5, "fats": 7.0 }
+  },
+  {
+    "id": "galette-de-riz",
+    "name": "Galette de Riz",
+    "category": "carbs",
+    "icon": "🍘",
+    "macros": { "carbs": 80.0, "proteins": 8.0, "fats": 3.0 }
+  },
+  {
+    "id": "pain-blanc",
+    "name": "Pain Blanc",
+    "category": "carbs",
+    "icon": "🥖",
+    "macros": { "carbs": 49.0, "proteins": 9.0, "fats": 3.3 }
+  },
+  {
+    "id": "tortilla",
+    "name": "Tortilla (Wraps)",
+    "category": "carbs",
+    "icon": "🌯",
+    "macros": { "carbs": 50.0, "proteins": 8.0, "fats": 7.0 }
+  },
+  {
+    "id": "cocopops",
+    "name": "Cocopops",
+    "category": "carbs",
+    "icon": "🥣",
+    "macros": { "carbs": 84.0, "proteins": 5.5, "fats": 1.5 }
+  },
+  {
+    "id": "quinoa",
+    "name": "Quinoa",
+    "category": "carbs",
+    "icon": "🥗",
+    "macros": { "carbs": 64.0, "proteins": 14.0, "fats": 6.0 }
+  },
+  {
+    "id": "pates-completes",
+    "name": "Pâtes Complètes",
+    "category": "carbs",
+    "icon": "🍝",
+    "macros": { "carbs": 65.0, "proteins": 13.0, "fats": 2.5 }
+  },
+  {
+    "id": "pain-seigle",
+    "name": "Pain de Seigle ou Complet",
+    "category": "carbs",
+    "icon": "🍞",
+    "macros": { "carbs": 40.0, "proteins": 8.0, "fats": 2.0 }
+  },
+
+  {
+    "id": "poulet-dinde",
+    "name": "Blanc de Poulet / Dinde",
+    "category": "proteins",
+    "icon": "🍗",
+    "macros": { "carbs": 0.0, "proteins": 23.0, "fats": 1.5 }
+  },
+  {
+    "id": "oeufs",
+    "name": "Œufs Entiers",
+    "category": "proteins",
+    "icon": "🥚",
+    "macros": { "carbs": 1.0, "proteins": 12.5, "fats": 10.5 }
+  },
+  {
+    "id": "poisson-blanc",
+    "name": "Poisson Blanc (Cabillaud)",
+    "category": "proteins",
+    "icon": "🐟",
+    "macros": { "carbs": 0.0, "proteins": 18.0, "fats": 0.7 }
+  },
+  {
+    "id": "saumon",
+    "name": "Saumon",
+    "category": "proteins",
+    "icon": "🍣",
+    "macros": { "carbs": 0.0, "proteins": 20.0, "fats": 13.0 }
+  },
+  {
+    "id": "boeuf-maigre",
+    "name": "Bœuf Maigre (5% MG)",
+    "category": "proteins",
+    "icon": "🥩",
+    "macros": { "carbs": 0.0, "proteins": 21.0, "fats": 5.0 }
+  },
+  {
+    "id": "tofu",
+    "name": "Tofu / Tempeh",
+    "category": "proteins",
+    "icon": "🧊",
+    "macros": { "carbs": 2.0, "proteins": 15.0, "fats": 8.0 }
+  },
+  {
+    "id": "skyr",
+    "name": "Fromage Blanc 0% ou Skyr",
+    "category": "proteins",
+    "icon": "🥛",
+    "macros": { "carbs": 4.0, "proteins": 10.0, "fats": 0.2 }
+  },
+
+  {
+    "id": "avocat",
+    "name": "Avocat",
+    "category": "fats",
+    "icon": "🥑",
+    "macros": { "carbs": 9.0, "proteins": 2.0, "fats": 15.0 }
+  },
+  {
+    "id": "huile-olive",
+    "name": "Huile d'Olive Extra Vierge",
+    "category": "fats",
+    "icon": "🫒",
+    "macros": { "carbs": 0.0, "proteins": 0.0, "fats": 100.0 }
+  },
+  {
+    "id": "amandes",
+    "name": "Amandes / Noix",
+    "category": "fats",
+    "icon": "🥜",
+    "macros": { "carbs": 20.0, "proteins": 21.0, "fats": 50.0 }
+  },
+  {
+    "id": "beurre-cacahuete",
+    "name": "Beurre de Cacahuète (100%)",
+    "category": "fats",
+    "icon": "🍯",
+    "macros": { "carbs": 16.0, "proteins": 25.0, "fats": 50.0 }
+  },
+  {
+    "id": "graines-chia",
+    "name": "Graines de Chia / Lin",
+    "category": "fats",
+    "icon": "🌰",
+    "macros": { "carbs": 31.0, "proteins": 16.0, "fats": 31.0 }
+  },
+  {
+    "id": "chocolat-noir",
+    "name": "Chocolat Noir (min 85%)",
+    "category": "fats",
+    "icon": "🍫",
+    "macros": { "carbs": 19.0, "proteins": 11.0, "fats": 50.0 }
+  }
+]
